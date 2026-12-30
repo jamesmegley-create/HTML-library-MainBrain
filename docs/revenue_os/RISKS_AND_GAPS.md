@@ -28,11 +28,9 @@ Per handoff Section 31 Step 1.
 
 ## Process risks
 
-6. **Scope mismatch with the existing repo's identity.** `CLAUDE.md` currently describes MainBrain
-   as "a set of static, hand-authored HTML widgets... no build step, no framework, no backend."
-   Adding a large, evolving product spec and (eventually) real services into this repo changes that
-   description. `CLAUDE.md` should be kept accurate as this grows, or Revenue OS should be moved to
-   its own repository — this is flagged, not yet resolved.
+6. **Repository scope.** MainBrain is a set of static HTML widgets. Adding services would change
+   how the project is built and deployed. Whether Revenue OS belongs in a separate repository
+   remains open.
 7. **Documentation drift.** The foundational docs created in this pass (Constitution, Ontology,
    Scoring, etc.) are largely restructured directly from the handoff document. They are internally
    consistent with the handoff today but will drift from reality the moment real schemas, code, or

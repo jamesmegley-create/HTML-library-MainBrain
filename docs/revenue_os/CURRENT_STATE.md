@@ -12,7 +12,7 @@ decisions are grounded in fact rather than assumption.
 
 This repo (`MainBrain`, GitHub: `jamesmegley-create/mainbrain`) is James's personal "second brain"
 dashboard: a set of static, hand-authored HTML widgets with no build step, no framework, and no
-backend. It is a **display layer only**. See root `CLAUDE.md` for the full description.
+backend. It is a **display layer only**.
 
 Key facts:
 

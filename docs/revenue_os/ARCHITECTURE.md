@@ -73,11 +73,9 @@ tracked as an open question rather than decided unilaterally here — see `OPEN_
 
 - **Option A — same repo, new top-level areas.** Add `/services`, `/packages`, `/connectors`
   alongside the existing widget folders, and keep `docs/revenue_os/` (already created) as the
-  documentation home. Lowest friction — this repo's GitHub scope is the only repo actually
-  reachable in this session — but blurs MainBrain's current "no backend, no build step" identity;
-  `CLAUDE.md` would need a rewrite once real code lands here.
+  documentation home. This would add a backend and a build step to a static dashboard.
 - **Option B — separate repository.** Keep MainBrain as the personal dashboard it already is, and
-  give Revenue OS its own repo with its own `CLAUDE.md`, deployment target, and database. Cleaner
+  give Revenue OS a separate repository, deployment target, and database. Cleaner
   separation of concerns, but requires provisioning a new repo and adding it to future sessions via
   `add_repo`.
 
